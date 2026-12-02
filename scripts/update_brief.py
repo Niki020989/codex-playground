@@ -1,13 +1,13 @@
 """Update the public edition using official releases and ECB reference rates."""
 
-import csv
 import json
 import re
 from concurrent.futures import ThreadPoolExecutor
 from datetime import UTC, date, datetime, timedelta
-from decimal import Decimal, InvalidOperation
+from decimal import Decimal, InvalidOperation, ROUND_HALF_UP
 from email.utils import parsedate_to_datetime
 from html import unescape
+from html.parser import HTMLParser
 from pathlib import Path
 from urllib.error import URLError
 from urllib.parse import urlencode, urlsplit
@@ -31,11 +31,8 @@ FEEDS = {
         {"federalreserve.gov", "www.federalreserve.gov"},
     ),
 }
-FRED_CSV = "https://fred.stlouisfed.org/graph/fredgraph.csv"
-FRED_SERIES = {
-    "usd": "DEXINUS", "oil": "DCOILBRENTEU", "yield": "DGS10",
-    "fedLower": "DFEDTARL", "fedUpper": "DFEDTARU",
-}
+TREASURY_XML = "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml"
+BRENT_PAGE = "https://www.eia.gov/dnav/pet/hist/RBRTED.htm"
 ECB_XML = "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml"
 TOPICS = (
     (r"\b(?:monetary policy|repo rate|mpc|fomc|interest rates?)\b", "Rates and policy",
@@ -60,9 +57,9 @@ TOPICS = (
 def fetch(url):
     request = Request(url, headers={"User-Agent": "WealthGPT-India-Daily-Brief/1.0"})
     with urlopen(request, timeout=25) as response:
-        content = response.read(2_000_001)
-    if len(content) > 2_000_000:
-        raise ValueError("source response exceeded 2 MB")
+        content = response.read(5_000_001)
+    if len(content) > 5_000_000:
+        raise ValueError("source response exceeded 5 MB")
     return content
 
 
@@ -123,66 +120,112 @@ def read_releases(source, url, allowed_hosts, now):
     return releases
 
 
-def read_rates(today):
-    root = fetch_xml(ECB_XML)
-    rates = {}
-    for day in root.findall(".//{*}Cube[@time]"):
-        observed = date.fromisoformat(day.attrib["time"])
-        quote = day.find("{*}Cube[@currency='INR']")
-        if quote is None or observed > today:
+def recent_observations(values, today):
+    earliest = today - timedelta(days=95)
+    points = []
+    for day, raw_value in sorted(values.items()):
+        if not earliest <= day <= today:
             continue
-        value = quote.attrib.get("rate", "")
         try:
-            amount = Decimal(value)
+            value = Decimal(raw_value)
         except InvalidOperation:
             continue
-        if amount.is_finite() and amount > 0:
-            rates[observed.isoformat()] = value
-    if len(rates) < 2:
-        raise ValueError("fewer than two valid EUR/INR reference rates")
-    return [{"date": day, "value": rates[day]} for day in sorted(rates)]
-
-
-def read_fred(series_id, today):
-    window = urlencode({
-        "id": series_id,
-        "cosd": (today - timedelta(days=95)).isoformat(),
-        "coed": today.isoformat(),
-    })
-    csv_text = fetch(f"{FRED_CSV}?{window}").decode("utf-8-sig")
-    rows = csv.DictReader(csv_text.splitlines())
-    if not rows.fieldnames or series_id not in rows.fieldnames:
-        raise ValueError("missing data column")
-    observations = {}
-    for row in rows:
-        observed = date.fromisoformat(row.get("observation_date") or row["DATE"])
-        value = row[series_id]
-        try:
-            number = Decimal(value)
-        except (InvalidOperation, TypeError):
-            continue
-        if number.is_finite() and today - timedelta(days=95) <= observed <= today:
-            observations[observed.isoformat()] = value
-    if len(observations) < 2:
+        if value.is_finite() and value > 0:
+            points.append({"date": day.isoformat(), "value": raw_value})
+    if len(points) < 2:
         raise ValueError("fewer than two valid observations")
-    return [{"date": day, "value": observations[day]} for day in sorted(observations)]
+    return points
+
+
+def read_exchange_rates(today):
+    root = fetch_xml(ECB_XML)
+    euro, dollar = {}, {}
+    for day in root.findall(".//{*}Cube[@time]"):
+        observed = date.fromisoformat(day.attrib["time"])
+        rates = {quote.get("currency"): quote.get("rate") for quote in day}
+        if "INR" not in rates or "USD" not in rates:
+            continue
+        euro[observed] = rates["INR"]
+        try:
+            cross = Decimal(rates["INR"]) / Decimal(rates["USD"])
+            dollar[observed] = str(cross.quantize(Decimal("0.0001"), rounding=ROUND_HALF_UP))
+        except ArithmeticError:
+            continue
+    return {"eur": recent_observations(euro, today), "usd": recent_observations(dollar, today)}
+
+
+def read_treasury_yield(today):
+    values = {}
+    for year in sorted({today.year, (today - timedelta(days=95)).year}):
+        query = urlencode({"data": "daily_treasury_yield_curve", "field_tdr_date_value": year})
+        root = fetch_xml(f"{TREASURY_XML}?{query}")
+        for row in root.findall(".//{*}properties"):
+            observed = row.findtext("{*}NEW_DATE") or row.findtext("{*}New_Date")
+            value = row.findtext("{*}BC_10YEAR")
+            if observed and value:
+                values[date.fromisoformat(observed[:10])] = value
+    return {"yield": recent_observations(values, today)}
+
+
+class TableRows(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.rows = []
+        self.row = None
+        self.cell = None
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "tr":
+            self.row = []
+        elif tag == "td" and self.row is not None:
+            self.cell = []
+
+    def handle_data(self, data):
+        if self.cell is not None:
+            self.cell.append(data)
+
+    def handle_endtag(self, tag):
+        if tag == "td" and self.cell is not None and self.row is not None:
+            self.row.append(" ".join("".join(self.cell).split()))
+            self.cell = None
+        elif tag == "tr" and self.row is not None:
+            self.rows.append(self.row)
+            self.row = None
+
+
+def read_brent(today):
+    parser = TableRows()
+    parser.feed(fetch(BRENT_PAGE).decode("utf-8", errors="replace"))
+    values = {}
+    for row in parser.rows:
+        if len(row) != 6:
+            continue
+        week = re.match(r"(\d{4}) ([A-Za-z]{3})-\s*(\d{1,2}) to ", row[0])
+        if not week:
+            continue
+        monday = datetime.strptime(" ".join(week.groups()), "%Y %b %d").date()
+        for offset, value in enumerate(row[1:]):
+            if value:
+                values[monday + timedelta(days=offset)] = value
+    return {"oil": recent_observations(values, today)}
 
 
 def update_market_series(prior, today):
     series = prior.copy()
+    sources = {"ECB exchange rates": read_exchange_rates,
+               "US Treasury": read_treasury_yield, "EIA Brent": read_brent}
     successes = 0
-    with ThreadPoolExecutor(max_workers=len(FRED_SERIES) + 1) as pool:
-        jobs = {"eur": pool.submit(read_rates, today)}
-        jobs.update({name: pool.submit(read_fred, code, today) for name, code in FRED_SERIES.items()})
-        for name, job in jobs.items():
+    with ThreadPoolExecutor(max_workers=len(sources)) as pool:
+        jobs = {source: pool.submit(reader, today) for source, reader in sources.items()}
+        for source, job in jobs.items():
             try:
-                rates = job.result()
+                for name, rates in job.result().items():
+                    if not series.get(name) or rates[-1]["date"] >= series[name][-1]["date"]:
+                        series[name] = rates
+                    print(f"::notice::{name}: {len(rates)} observations through {rates[-1]['date']}.")
                 successes += 1
-                if not series.get(name) or rates[-1]["date"] >= series[name][-1]["date"]:
-                    series[name] = rates
-                print(f"::notice::{name}: {len(rates)} observations through {rates[-1]['date']}.")
             except (URLError, TimeoutError, ValueError, ElementTree.ParseError) as exc:
-                print(f"::warning::{name}: {exc}")
+                print(f"::warning::{source}: {exc}")
     return series, successes
 
 

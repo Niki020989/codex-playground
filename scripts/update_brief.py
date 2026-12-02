@@ -1,14 +1,16 @@
 """Update the public edition using official releases and ECB reference rates."""
 
+import csv
 import json
 import re
+from concurrent.futures import ThreadPoolExecutor
 from datetime import UTC, date, datetime, timedelta
 from decimal import Decimal, InvalidOperation
 from email.utils import parsedate_to_datetime
 from html import unescape
 from pathlib import Path
 from urllib.error import URLError
-from urllib.parse import urlsplit
+from urllib.parse import urlencode, urlsplit
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree
 from zoneinfo import ZoneInfo
@@ -24,10 +26,19 @@ FEEDS = {
         "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=1",
         {"pib.gov.in", "www.pib.gov.in", "static.pib.gov.in"},
     ),
+    "Federal Reserve": (
+        "https://www.federalreserve.gov/feeds/press_monetary.xml",
+        {"federalreserve.gov", "www.federalreserve.gov"},
+    ),
+}
+FRED_CSV = "https://fred.stlouisfed.org/graph/fredgraph.csv"
+FRED_SERIES = {
+    "usd": "DEXINUS", "oil": "DCOILBRENTEU", "yield": "DGS10",
+    "fedLower": "DFEDTARL", "fedUpper": "DFEDTARU",
 }
 ECB_XML = "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml"
 TOPICS = (
-    (r"\b(?:monetary policy|repo rate|mpc|interest rates?)\b", "Rates and policy",
+    (r"\b(?:monetary policy|repo rate|mpc|fomc|interest rates?)\b", "Rates and policy",
      "Policy decisions and guidance can affect borrowing costs and bond yields."),
     (r"\b(?:cpi|wpi|consumer price|wholesale price|inflation)\b", "Inflation",
      "Price releases help track purchasing power and the outlook for interest rates."),
@@ -46,13 +57,17 @@ TOPICS = (
 )
 
 
-def fetch_xml(url):
+def fetch(url):
     request = Request(url, headers={"User-Agent": "WealthGPT-India-Daily-Brief/1.0"})
     with urlopen(request, timeout=25) as response:
         content = response.read(2_000_001)
     if len(content) > 2_000_000:
         raise ValueError("source response exceeded 2 MB")
-    return ElementTree.fromstring(content)
+    return content
+
+
+def fetch_xml(url):
+    return ElementTree.fromstring(fetch(url))
 
 
 def clean_text(text):
@@ -128,6 +143,49 @@ def read_rates(today):
     return [{"date": day, "value": rates[day]} for day in sorted(rates)]
 
 
+def read_fred(series_id, today):
+    window = urlencode({
+        "id": series_id,
+        "cosd": (today - timedelta(days=95)).isoformat(),
+        "coed": today.isoformat(),
+    })
+    csv_text = fetch(f"{FRED_CSV}?{window}").decode("utf-8-sig")
+    rows = csv.DictReader(csv_text.splitlines())
+    if not rows.fieldnames or series_id not in rows.fieldnames:
+        raise ValueError("missing data column")
+    observations = {}
+    for row in rows:
+        observed = date.fromisoformat(row.get("observation_date") or row["DATE"])
+        value = row[series_id]
+        try:
+            number = Decimal(value)
+        except (InvalidOperation, TypeError):
+            continue
+        if number.is_finite() and today - timedelta(days=95) <= observed <= today:
+            observations[observed.isoformat()] = value
+    if len(observations) < 2:
+        raise ValueError("fewer than two valid observations")
+    return [{"date": day, "value": observations[day]} for day in sorted(observations)]
+
+
+def update_market_series(prior, today):
+    series = prior.copy()
+    successes = 0
+    with ThreadPoolExecutor(max_workers=len(FRED_SERIES) + 1) as pool:
+        jobs = {"eur": pool.submit(read_rates, today)}
+        jobs.update({name: pool.submit(read_fred, code, today) for name, code in FRED_SERIES.items()})
+        for name, job in jobs.items():
+            try:
+                rates = job.result()
+                successes += 1
+                if not series.get(name) or rates[-1]["date"] >= series[name][-1]["date"]:
+                    series[name] = rates
+                print(f"::notice::{name}: {len(rates)} observations through {rates[-1]['date']}.")
+            except (URLError, TimeoutError, ValueError, ElementTree.ParseError) as exc:
+                print(f"::warning::{name}: {exc}")
+    return series, successes
+
+
 def main():
     now = datetime.now(UTC).replace(microsecond=0)
     prior = json.loads(EDITION.read_text()) if EDITION.exists() else {}
@@ -156,20 +214,20 @@ def main():
             news.append(item)
             urls.add(item["url"])
             titles.add(title)
-        if len(news) == 5:
+        if len(news) == 8:
             break
     if news and news != previous_news:
         current["news"] = news
         current["newsUpdatedAt"] = now.isoformat()
 
-    try:
-        rates = read_rates(now.astimezone(INDIA).date())
-        accessible += 1
-        old_rates = prior.get("eurInr", [])
-        if not old_rates or rates[-1]["date"] >= old_rates[-1]["date"]:
-            current["eurInr"] = rates
-    except (URLError, TimeoutError, ValueError, ElementTree.ParseError) as exc:
-        print(f"::warning::European Central Bank: {exc}")
+    prior_series = prior.get("marketSeries", {})
+    if not prior_series and prior.get("eurInr"):
+        prior_series = {"eur": prior["eurInr"]}
+    series, rate_sources = update_market_series(prior_series, now.astimezone(INDIA).date())
+    accessible += rate_sources
+    if series:
+        current["marketSeries"] = series
+        current["eurInr"] = series.get("eur", [])
 
     if not accessible:
         raise SystemExit("No official data source responded. Previous edition retained.")
@@ -182,7 +240,7 @@ def main():
     temp.write_text(json.dumps(current, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     temp.replace(EDITION)
     print(f"Saved {len(current.get('news', []))} releases and "
-          f"{len(current.get('eurInr', []))} EUR/INR observations.")
+          f"{len(current.get('marketSeries', {}))} market series.")
 
 
 if __name__ == "__main__":

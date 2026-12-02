@@ -2,7 +2,6 @@
 
 import json
 import re
-import sys
 from datetime import UTC, date, datetime, timedelta
 from decimal import Decimal, InvalidOperation
 from email.utils import parsedate_to_datetime
@@ -137,10 +136,12 @@ def main():
     accessible = 0
     for source, (url, hosts) in FEEDS.items():
         try:
-            incoming.extend(read_releases(source, url, hosts, now))
+            releases = read_releases(source, url, hosts, now)
+            incoming.extend(releases)
             accessible += 1
+            print(f"::notice::{source}: {len(releases)} recent releases matched.")
         except (URLError, TimeoutError, ValueError, ElementTree.ParseError) as exc:
-            print(f"{source}: {exc}", file=sys.stderr)
+            print(f"::warning::{source}: {exc}")
 
     previous_news = prior.get("news", [])
     candidates = sorted(
@@ -168,7 +169,7 @@ def main():
         if not old_rates or rates[-1]["date"] >= old_rates[-1]["date"]:
             current["eurInr"] = rates
     except (URLError, TimeoutError, ValueError, ElementTree.ParseError) as exc:
-        print(f"European Central Bank: {exc}", file=sys.stderr)
+        print(f"::warning::European Central Bank: {exc}")
 
     if not accessible:
         raise SystemExit("No official data source responded. Previous edition retained.")

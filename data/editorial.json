@@ -1,0 +1,80 @@
+{
+  "highlights": [
+    {
+      "topic": "India equities",
+      "title": "Indian equities fell in the afternoon session",
+      "summary": "At 3 pm IST on 2 December, the Nifty 50 was at 25,592, down 1.16%, and the Sensex was down 1.22%. The previous completed Nifty session closed at 25,893.25.",
+      "context": "An intraday print can move before the close. The dashboard keeps the completed-session figure separately.",
+      "publishedAt": "2026-12-02",
+      "source": "Business Standard · 3 pm market update",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html?1796182060="
+    },
+    {
+      "topic": "India growth",
+      "title": "India’s real GDP grew 7.9% in the September quarter",
+      "summary": "The first estimate puts July–September 2026 real GDP growth at 7.9% year on year, up from 7.8% in the preceding quarter. Manufacturing was among the main contributors to growth.",
+      "context": "The figure describes the economy through September. The December RBI decision will give a more recent reading of the policy outlook.",
+      "publishedAt": "2026-11-30",
+      "source": "MoSPI · Q2 GDP release",
+      "url": "https://www.mospi.gov.in/uploads/release_calendar/1796035887893_Press_Note_on_GDP_Estimates_for_Q2_2026-27.pdf"
+    },
+    {
+      "topic": "Rates and inflation",
+      "title": "RBI policy meeting runs from 2 to 4 December",
+      "summary": "The RBI raised the repo rate to 5.50% at its October meeting. October retail inflation came in at 6.09% year on year, up from 5.54% in September.",
+      "context": "The policy statement and updated inflation outlook matter for home-loan rates and the yield sensitivity of debt funds.",
+      "publishedAt": "2026-12-02",
+      "source": "RBI · MPC resolution and meeting dates",
+      "url": "https://rbi.org.in/scriptS/BS_PressReleaseDisplay.aspx?prid=63742"
+    },
+    {
+      "topic": "Energy and the rupee",
+      "title": "Brent rose above $96 in Wednesday trading",
+      "summary": "Business Standard reported that Brent moved above $96 a barrel during the session as shipping risks around the Strait of Hormuz returned to focus.",
+      "context": "A sustained rise in dollar oil prices can increase India’s import bill. A weaker rupee can compound the cost in local currency.",
+      "publishedAt": "2026-12-02",
+      "source": "Business Standard · energy coverage",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html?1796182060="
+    },
+    {
+      "topic": "Gold and silver",
+      "title": "Domestic bullion benchmarks edged higher on 1 December",
+      "summary": "IBJA’s evening reference rates were ₹1,25,271 per 10 g for 999 gold and ₹1,53,350 per kg for 999 silver, both before GST. Both were above the previous session’s evening readings.",
+      "context": "These are nationwide reference rates. Local quotes can differ with taxes, dealer spreads, and making charges.",
+      "publishedAt": "2026-12-02",
+      "source": "IBJA · 2 December bullion report",
+      "url": "https://www.ibja.co/Upload/IBJA_Bullion%20Daily%20Report%20-%2002-12-2026.pdf"
+    }
+  ],
+  "snapshots": [
+    {"label":"Nifty 50","value":"25,893.25","date":"2026-12-01","detail":"Completed session close · down 0.98%","source":"Canara Robeco market update","url":"https://www.canararobeco.com/daily-market-updates/"},
+    {"label":"Sensex","value":"84,483.08","date":"2026-12-01","detail":"Completed session close · down 0.63%","source":"NDTV Profit market close","url":"https://www.ndtvprofit.com/markets/stock-market-today-all-you-need-to-know-going-into-trade-on-dec-2-12403981"},
+    {"label":"FII / DII cash flows","value":"FII +₹604 cr","date":"2026-12-01","detail":"DII −₹119 cr · net institutional cash trades, rounded","source":"Axis Direct morning note","url":"https://simplehai.axisdirect.in/app/index.php/insights/reports/downloadReport/file/Morning%2Bnote%2Band%2BCA%2B02%2BDecember%2B2026_02-12-2026_08.pdf/type/fundamental"},
+    {"label":"RBI repo rate","value":"5.50%","date":"2026-10-07","detail":"Effective from the October MPC decision","source":"RBI MPC resolution","url":"https://rbi.org.in/scriptS/BS_PressReleaseDisplay.aspx?prid=63742"},
+    {"label":"Fed target range","value":"3.75%–4.00%","date":"2026-10-29","detail":"Effective from the October FOMC meeting","source":"Federal Reserve minutes","url":"https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261028.pdf#page=12"},
+    {"label":"India retail inflation","value":"6.09%","date":"2026-10","detail":"October CPI · year on year, provisional","source":"MoSPI CPI release","url":"https://www.mospi.gov.in/uploads/release_calendar/1794480152014_Press_Release_of_CPI_for_October_2026_.pdf"},
+    {"label":"Global risk","value":"Gulf shipping","date":"2026-12-02","detail":"Renewed Hormuz supply concerns · reported developments","source":"Business Standard energy coverage","url":"https://www.business-standard.com/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html?1796182060="}
+  ],
+  "bullion": {
+    "source": "IBJA · 999 purity, PM benchmark",
+    "url": "https://www.ibja.co/Upload/IBJA_Bullion%20Daily%20Report%20-%2002-12-2026.pdf",
+    "rows": [
+      {"date":"2026-11-26","gold":"122641","silver":"147347"},
+      {"date":"2026-11-27","gold":"126299","silver":"154300"},
+      {"date":"2026-11-30","gold":"125131","silver":"152369"},
+      {"date":"2026-12-01","gold":"125271","silver":"153350"}
+    ]
+  },
+  "calendar": [
+    {"title":"RBI monetary policy meeting","region":"India","date":"2026-12-02","end":"2026-12-04","context":"Repo rate and inflation guidance","source":"RBI","url":"https://rbi.org.in/SCRIPTs/BS_PressReleaseDisplay.aspx?prid=62422"},
+    {"title":"US employment report","region":"United States","date":"2026-12-04","time":"7:00 pm IST","context":"US jobs and wage growth","source":"BLS","url":"https://www.bls.gov/schedule/2026/12_sched_list.htm"},
+    {"title":"FOMC policy decision","region":"United States","date":"2026-12-10","time":"12:30 am IST · 9 Dec US time","context":"US policy rates and economic projections","source":"Federal Reserve","url":"https://www.federalreserve.gov/newsevents/2026-december.htm"},
+    {"title":"US CPI","region":"United States","date":"2026-12-10","time":"7:00 pm IST","context":"US consumer inflation","source":"BLS","url":"https://www.bls.gov/schedule/2026/12_sched_list.htm"},
+    {"title":"India CPI","region":"India","date":"2026-12-12","context":"Domestic inflation and purchasing power","source":"MoSPI","url":"https://www.mospi.gov.in/uploads/documents/releaseCalender/1779709510470-ADVANCE%20RELEASE%20CALENDAR%202026-27%20Updated%2025.05.2026.pdf#page=5"},
+    {"title":"US employment report","region":"United States","date":"2027-01-08","time":"7:00 pm IST","context":"US jobs and wage growth","source":"BLS","url":"https://www.bls.gov/schedule/2027/01_sched.htm"},
+    {"title":"India CPI","region":"India","date":"2027-01-12","context":"Domestic consumer inflation","source":"MoSPI","url":"https://www.mospi.gov.in/uploads/documents/releaseCalender/1779709510470-ADVANCE%20RELEASE%20CALENDAR%202026-27%20Updated%2025.05.2026.pdf#page=5"},
+    {"title":"US CPI","region":"United States","date":"2027-01-13","time":"7:00 pm IST","context":"US consumer inflation","source":"BLS","url":"https://www.bls.gov/schedule/2027/01_sched.htm"},
+    {"title":"RBI monetary policy meeting","region":"India","date":"2027-02-03","end":"2027-02-05","context":"Repo rate and inflation guidance","source":"RBI","url":"https://rbi.org.in/SCRIPTs/BS_PressReleaseDisplay.aspx?prid=62422"},
+    {"title":"India CPI","region":"India","date":"2027-02-12","context":"Domestic consumer inflation","source":"MoSPI","url":"https://www.mospi.gov.in/uploads/documents/releaseCalender/1779709510470-ADVANCE%20RELEASE%20CALENDAR%202026-27%20Updated%2025.05.2026.pdf#page=5"}
+  ]
+}

@@ -1,0 +1,34 @@
+name: Refresh WealthGPT India brief
+
+on:
+  schedule:
+    - cron: '45 12 * * *' # 6:15 pm India Standard Time
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: wealthgpt-daily-brief
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - name: Fetch official releases and reference rates
+        run: python3 scripts/update_brief.py
+      - name: Save the edition when source data changes
+        run: |
+          if [[ -z "$(git status --porcelain -- data/brief.json)" ]]; then
+            exit 0
+          fi
+          git add -- data/brief.json
+          git -c user.name='github-actions[bot]' \
+              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit -m 'Refresh WealthGPT India daily edition'
+          git push origin HEAD:main

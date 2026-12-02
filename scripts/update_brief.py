@@ -10,7 +10,7 @@ from html import unescape
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.error import URLError
-from urllib.parse import urlencode, urlsplit
+from urllib.parse import urlsplit
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree
 from zoneinfo import ZoneInfo
@@ -31,7 +31,7 @@ FEEDS = {
         {"federalreserve.gov", "www.federalreserve.gov"},
     ),
 }
-TREASURY_XML = "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml"
+FED_YIELDS = "https://www.federalreserve.gov/releases/h15/"
 BRENT_PAGE = "https://www.eia.gov/dnav/pet/hist/RBRTED.htm"
 ECB_XML = "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml"
 TOPICS = (
@@ -154,19 +154,6 @@ def read_exchange_rates(today):
     return {"eur": recent_observations(euro, today), "usd": recent_observations(dollar, today)}
 
 
-def read_treasury_yield(today):
-    values = {}
-    for year in sorted({today.year, (today - timedelta(days=95)).year}):
-        query = urlencode({"data": "daily_treasury_yield_curve", "field_tdr_date_value": year})
-        root = fetch_xml(f"{TREASURY_XML}?{query}")
-        for row in root.findall(".//{*}properties"):
-            observed = row.findtext("{*}NEW_DATE") or row.findtext("{*}New_Date")
-            value = row.findtext("{*}BC_10YEAR")
-            if observed and value:
-                values[date.fromisoformat(observed[:10])] = value
-    return {"yield": recent_observations(values, today)}
-
-
 class TableRows(HTMLParser):
     def __init__(self):
         super().__init__()
@@ -177,20 +164,40 @@ class TableRows(HTMLParser):
     def handle_starttag(self, tag, attrs):
         if tag == "tr":
             self.row = []
-        elif tag == "td" and self.row is not None:
+        elif tag in {"th", "td"} and self.row is not None:
             self.cell = []
+        elif tag == "br" and self.cell is not None:
+            self.cell.append(" ")
 
     def handle_data(self, data):
         if self.cell is not None:
             self.cell.append(data)
 
     def handle_endtag(self, tag):
-        if tag == "td" and self.cell is not None and self.row is not None:
+        if tag in {"th", "td"} and self.cell is not None and self.row is not None:
             self.row.append(" ".join("".join(self.cell).split()))
             self.cell = None
         elif tag == "tr" and self.row is not None:
             self.rows.append(self.row)
             self.row = None
+
+
+def read_treasury_yield(today):
+    parser = TableRows()
+    parser.feed(fetch(FED_YIELDS).decode("utf-8", errors="replace"))
+    dates = []
+    nominal = False
+    for row in parser.rows:
+        if not row:
+            continue
+        if row[0].strip().lower() == "instruments":
+            dates = [datetime.strptime(cell.rstrip("* "), "%Y %b %d").date()
+                     for cell in row[1:]]
+        elif row[0].startswith("Nominal"):
+            nominal = True
+        elif nominal and row[0] == "10-year" and len(row) == len(dates) + 1:
+            return {"yield": recent_observations(dict(zip(dates, row[1:])), today)}
+    raise ValueError("nominal 10-year row was not found in H.15")
 
 
 def read_brent(today):
@@ -213,7 +220,7 @@ def read_brent(today):
 def update_market_series(prior, today):
     series = prior.copy()
     sources = {"ECB exchange rates": read_exchange_rates,
-               "US Treasury": read_treasury_yield, "EIA Brent": read_brent}
+               "Federal Reserve H.15": read_treasury_yield, "EIA Brent": read_brent}
     successes = 0
     with ThreadPoolExecutor(max_workers=len(sources)) as pool:
         jobs = {source: pool.submit(reader, today) for source, reader in sources.items()}
@@ -221,6 +228,11 @@ def update_market_series(prior, today):
             try:
                 for name, rates in job.result().items():
                     if not series.get(name) or rates[-1]["date"] >= series[name][-1]["date"]:
+                        if name == "yield":
+                            previous = {date.fromisoformat(point["date"]): point["value"]
+                                        for point in series.get(name, [])}
+                            previous.update({date.fromisoformat(point["date"]): point["value"] for point in rates})
+                            rates = recent_observations(previous, today)
                         series[name] = rates
                     print(f"::notice::{name}: {len(rates)} observations through {rates[-1]['date']}.")
                 successes += 1

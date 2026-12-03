@@ -1,6 +1,24 @@
 {
   "news": [
     {
+      "title": "Underwriting Auction for sale of Government Securities for ₹36,000 crore on December 04, 2026",
+      "summary": "",
+      "topic": "Government bonds",
+      "context": "Government borrowing and auction results offer a read on bond demand and funding costs.",
+      "source": "Reserve Bank of India",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64110",
+      "publishedAt": "2026-12-03T06:05:00+00:00"
+    },
+    {
+      "title": "Money Market Operations as on December 02, 2026",
+      "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A.",
+      "topic": "Banking and liquidity",
+      "context": "Banking and liquidity releases help track how financial conditions are changing.",
+      "source": "Reserve Bank of India",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64108",
+      "publishedAt": "2026-12-03T03:30:00+00:00"
+    },
+    {
       "title": "Treasury Bills: Full Auction Result",
       "summary": "(Amount in ₹ crore) Auction Results 91-Day 182-Day 364-Day I.",
       "topic": "Government bonds",
@@ -46,16 +64,8 @@
       "publishedAt": "2026-12-01T11:10:00+00:00"
     }
   ],
-  "newsUpdatedAt": "2026-12-02T10:01:15+00:00",
+  "newsUpdatedAt": "2026-12-03T15:20:37+00:00",
   "eurInr": [
-    {
-      "date": "2026-09-03",
-      "value": "109.75"
-    },
-    {
-      "date": "2026-09-04",
-      "value": "109.8165"
-    },
     {
       "date": "2026-09-07",
       "value": "109.821"
@@ -303,18 +313,18 @@
     {
       "date": "2026-12-01",
       "value": "100.8933"
+    },
+    {
+      "date": "2026-12-02",
+      "value": "100.949"
+    },
+    {
+      "date": "2026-12-03",
+      "value": "100.6625"
     }
   ],
   "marketSeries": {
     "eur": [
-      {
-        "date": "2026-09-03",
-        "value": "109.75"
-      },
-      {
-        "date": "2026-09-04",
-        "value": "109.8165"
-      },
       {
         "date": "2026-09-07",
         "value": "109.821"
@@ -562,17 +572,17 @@
       {
         "date": "2026-12-01",
         "value": "100.8933"
+      },
+      {
+        "date": "2026-12-02",
+        "value": "100.949"
+      },
+      {
+        "date": "2026-12-03",
+        "value": "100.6625"
       }
     ],
     "usd": [
-      {
-        "date": "2026-09-03",
-        "value": "94.4899"
-      },
-      {
-        "date": "2026-09-04",
-        "value": "94.4902"
-      },
       {
         "date": "2026-09-07",
         "value": "94.4941"
@@ -820,6 +830,14 @@
       {
         "date": "2026-12-01",
         "value": "92.5033"
+      },
+      {
+        "date": "2026-12-02",
+        "value": "92.9891"
+      },
+      {
+        "date": "2026-12-03",
+        "value": "92.9736"
       }
     ],
     "oil": [
@@ -1066,6 +1084,26 @@
       {
         "date": "2026-11-24",
         "value": "91.80"
+      },
+      {
+        "date": "2026-11-25",
+        "value": "96.11"
+      },
+      {
+        "date": "2026-11-26",
+        "value": "98.14"
+      },
+      {
+        "date": "2026-11-27",
+        "value": "99.91"
+      },
+      {
+        "date": "2026-11-30",
+        "value": "99.13"
+      },
+      {
+        "date": "2026-12-01",
+        "value": "98.28"
       }
     ],
     "yield": [
@@ -1084,6 +1122,10 @@
       {
         "date": "2026-11-30",
         "value": "4.93"
+      },
+      {
+        "date": "2026-12-01",
+        "value": "5.06"
       }
     ]
   }

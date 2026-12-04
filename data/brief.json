@@ -1,6 +1,24 @@
 {
   "news": [
     {
+      "title": "Auction of State Government Securities",
+      "summary": "The following State Governments have offered to sell stock by way of auction, for an aggregate amount of ₹31,960 Crore (Face Value).",
+      "topic": "Government bonds",
+      "context": "Government borrowing and auction results offer a read on bond demand and funding costs.",
+      "source": "Reserve Bank of India",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64131",
+      "publishedAt": "2026-12-04T13:45:00+00:00"
+    },
+    {
+      "title": "Auction of 91-Day, 182-Day and 364-Day Treasury Bills",
+      "summary": "Reserve Bank of India announces the auction of Government of India Treasury Bills as per the following details: Sr.",
+      "topic": "Government bonds",
+      "context": "Government borrowing and auction results offer a read on bond demand and funding costs.",
+      "source": "Reserve Bank of India",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64125",
+      "publishedAt": "2026-12-04T12:00:00+00:00"
+    },
+    {
       "title": "Underwriting Auction for sale of Government Securities for ₹36,000 crore on December 04, 2026",
       "summary": "",
       "topic": "Government bonds",
@@ -53,18 +71,9 @@
       "source": "Reserve Bank of India",
       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64094",
       "publishedAt": "2026-12-01T12:00:00+00:00"
-    },
-    {
-      "title": "State Government Securities - Full Auction Result",
-      "summary": "",
-      "topic": "Government bonds",
-      "context": "Government borrowing and auction results offer a read on bond demand and funding costs.",
-      "source": "Reserve Bank of India",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64092",
-      "publishedAt": "2026-12-01T11:10:00+00:00"
     }
   ],
-  "newsUpdatedAt": "2026-12-03T15:20:37+00:00",
+  "newsUpdatedAt": "2026-12-04T21:14:02+00:00",
   "eurInr": [
     {
       "date": "2026-09-07",
@@ -321,6 +330,10 @@
     {
       "date": "2026-12-03",
       "value": "100.6625"
+    },
+    {
+      "date": "2026-12-04",
+      "value": "100.427"
     }
   ],
   "marketSeries": {
@@ -580,6 +593,10 @@
       {
         "date": "2026-12-03",
         "value": "100.6625"
+      },
+      {
+        "date": "2026-12-04",
+        "value": "100.427"
       }
     ],
     "usd": [
@@ -838,6 +855,10 @@
       {
         "date": "2026-12-03",
         "value": "92.9736"
+      },
+      {
+        "date": "2026-12-04",
+        "value": "92.9794"
       }
     ],
     "oil": [
@@ -1126,6 +1147,10 @@
       {
         "date": "2026-12-01",
         "value": "5.06"
+      },
+      {
+        "date": "2026-12-02",
+        "value": "5.07"
       }
     ]
   }

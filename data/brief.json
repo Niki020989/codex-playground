@@ -1,6 +1,42 @@
 {
   "news": [
     {
+      "title": "State Government Securities - Full Auction Result",
+      "summary": "",
+      "topic": "Government bonds",
+      "context": "Government borrowing and auction results offer a read on bond demand and funding costs.",
+      "source": "Reserve Bank of India",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64151",
+      "publishedAt": "2026-12-08T11:00:00+00:00"
+    },
+    {
+      "title": "RBI issues Draft Amendment Directions for ‘Disclosure of Interest Rates on Loans by Regulated Entities’",
+      "summary": "Reserve Bank has issued certain instructions on matters related to disclosure of interest rates on loans extended by banks.",
+      "topic": "Rates and policy",
+      "context": "Policy decisions and guidance can affect borrowing costs and bond yields.",
+      "source": "Reserve Bank of India",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64150",
+      "publishedAt": "2026-12-08T10:35:00+00:00"
+    },
+    {
+      "title": "Result of Yield/Price Based Auction of State Government Securities",
+      "summary": "Sr.",
+      "topic": "Government bonds",
+      "context": "Government borrowing and auction results offer a read on bond demand and funding costs.",
+      "source": "Reserve Bank of India",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64148",
+      "publishedAt": "2026-12-08T09:25:00+00:00"
+    },
+    {
+      "title": "Money Market Operations as on December 07, 2026",
+      "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A.",
+      "topic": "Banking and liquidity",
+      "context": "Banking and liquidity releases help track how financial conditions are changing.",
+      "source": "Reserve Bank of India",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64146",
+      "publishedAt": "2026-12-08T03:30:00+00:00"
+    },
+    {
       "title": "Auction of State Government Securities",
       "summary": "The following State Governments have offered to sell stock by way of auction, for an aggregate amount of ₹31,960 Crore (Face Value).",
       "topic": "Government bonds",
@@ -35,50 +71,10 @@
       "source": "Reserve Bank of India",
       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64108",
       "publishedAt": "2026-12-03T03:30:00+00:00"
-    },
-    {
-      "title": "Treasury Bills: Full Auction Result",
-      "summary": "(Amount in ₹ crore) Auction Results 91-Day 182-Day 364-Day I.",
-      "topic": "Government bonds",
-      "context": "Government borrowing and auction results offer a read on bond demand and funding costs.",
-      "source": "Reserve Bank of India",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64103",
-      "publishedAt": "2026-12-02T09:10:00+00:00"
-    },
-    {
-      "title": "Money Market Operations as on December 01, 2026",
-      "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A.",
-      "topic": "Banking and liquidity",
-      "context": "Banking and liquidity releases help track how financial conditions are changing.",
-      "source": "Reserve Bank of India",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64097",
-      "publishedAt": "2026-12-02T03:30:00+00:00"
-    },
-    {
-      "title": "Developments in India’s Balance of Payments during the Second Quarter (July-September) of 2026-27",
-      "summary": "",
-      "topic": "Rupee and external sector",
-      "context": "External balances and currency developments help explain India's exposure to global markets.",
-      "source": "Reserve Bank of India",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64095",
-      "publishedAt": "2026-12-01T12:00:00+00:00"
-    },
-    {
-      "title": "Sources of Variation in India’s Foreign Exchange Reserves during April-September 2026",
-      "summary": "",
-      "topic": "Rupee and external sector",
-      "context": "External balances and currency developments help explain India's exposure to global markets.",
-      "source": "Reserve Bank of India",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64094",
-      "publishedAt": "2026-12-01T12:00:00+00:00"
     }
   ],
-  "newsUpdatedAt": "2026-12-04T21:14:02+00:00",
+  "newsUpdatedAt": "2026-12-08T23:48:39+00:00",
   "eurInr": [
-    {
-      "date": "2026-09-09",
-      "value": "110.8225"
-    },
     {
       "date": "2026-09-10",
       "value": "110.8645"
@@ -330,14 +326,14 @@
     {
       "date": "2026-12-07",
       "value": "100.751"
+    },
+    {
+      "date": "2026-12-08",
+      "value": "100.369"
     }
   ],
   "marketSeries": {
     "eur": [
-      {
-        "date": "2026-09-09",
-        "value": "110.8225"
-      },
       {
         "date": "2026-09-10",
         "value": "110.8645"
@@ -589,13 +585,13 @@
       {
         "date": "2026-12-07",
         "value": "100.751"
+      },
+      {
+        "date": "2026-12-08",
+        "value": "100.369"
       }
     ],
     "usd": [
-      {
-        "date": "2026-09-09",
-        "value": "95.1103"
-      },
       {
         "date": "2026-09-10",
         "value": "95.4412"
@@ -847,13 +843,13 @@
       {
         "date": "2026-12-07",
         "value": "92.7299"
+      },
+      {
+        "date": "2026-12-08",
+        "value": "92.5401"
       }
     ],
     "oil": [
-      {
-        "date": "2026-09-04",
-        "value": "102.24"
-      },
       {
         "date": "2026-09-07",
         "value": "104.47"
@@ -1134,6 +1130,10 @@
       },
       {
         "date": "2026-12-04",
+        "value": "5.01"
+      },
+      {
+        "date": "2026-12-07",
         "value": "5.01"
       }
     ]

@@ -1,6 +1,42 @@
 {
   "news": [
     {
+      "title": "Money Market Operations as on December 09, 2026",
+      "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A.",
+      "topic": "Banking and liquidity",
+      "context": "Banking and liquidity releases help track how financial conditions are changing.",
+      "source": "Reserve Bank of India",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64163",
+      "publishedAt": "2026-12-10T03:30:00+00:00"
+    },
+    {
+      "title": "Federal Reserve issues FOMC statement",
+      "summary": "",
+      "topic": "Rates and policy",
+      "context": "Policy decisions and guidance can affect borrowing costs and bond yields.",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "publishedAt": "2026-12-09T19:00:00+00:00"
+    },
+    {
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "summary": "",
+      "topic": "Rates and policy",
+      "context": "Policy decisions and guidance can affect borrowing costs and bond yields.",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+      "publishedAt": "2026-12-09T19:00:00+00:00"
+    },
+    {
+      "title": "Treasury Bills: Full Auction Result",
+      "summary": "(Amount in ₹ crore) Auction Results 91-Day 182-Day 364-Day I.",
+      "topic": "Government bonds",
+      "context": "Government borrowing and auction results offer a read on bond demand and funding costs.",
+      "source": "Reserve Bank of India",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64156",
+      "publishedAt": "2026-12-09T09:10:00+00:00"
+    },
+    {
       "title": "State Government Securities - Full Auction Result",
       "summary": "",
       "topic": "Government bonds",
@@ -35,50 +71,10 @@
       "source": "Reserve Bank of India",
       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64146",
       "publishedAt": "2026-12-08T03:30:00+00:00"
-    },
-    {
-      "title": "Auction of State Government Securities",
-      "summary": "The following State Governments have offered to sell stock by way of auction, for an aggregate amount of ₹31,960 Crore (Face Value).",
-      "topic": "Government bonds",
-      "context": "Government borrowing and auction results offer a read on bond demand and funding costs.",
-      "source": "Reserve Bank of India",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64131",
-      "publishedAt": "2026-12-04T13:45:00+00:00"
-    },
-    {
-      "title": "Auction of 91-Day, 182-Day and 364-Day Treasury Bills",
-      "summary": "Reserve Bank of India announces the auction of Government of India Treasury Bills as per the following details: Sr.",
-      "topic": "Government bonds",
-      "context": "Government borrowing and auction results offer a read on bond demand and funding costs.",
-      "source": "Reserve Bank of India",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64125",
-      "publishedAt": "2026-12-04T12:00:00+00:00"
-    },
-    {
-      "title": "Underwriting Auction for sale of Government Securities for ₹36,000 crore on December 04, 2026",
-      "summary": "",
-      "topic": "Government bonds",
-      "context": "Government borrowing and auction results offer a read on bond demand and funding costs.",
-      "source": "Reserve Bank of India",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64110",
-      "publishedAt": "2026-12-03T06:05:00+00:00"
-    },
-    {
-      "title": "Money Market Operations as on December 02, 2026",
-      "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A.",
-      "topic": "Banking and liquidity",
-      "context": "Banking and liquidity releases help track how financial conditions are changing.",
-      "source": "Reserve Bank of India",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64108",
-      "publishedAt": "2026-12-03T03:30:00+00:00"
     }
   ],
-  "newsUpdatedAt": "2026-12-08T23:48:39+00:00",
+  "newsUpdatedAt": "2026-12-10T03:44:08+00:00",
   "eurInr": [
-    {
-      "date": "2026-09-10",
-      "value": "110.8645"
-    },
     {
       "date": "2026-09-11",
       "value": "110.7675"
@@ -330,14 +326,14 @@
     {
       "date": "2026-12-08",
       "value": "100.369"
+    },
+    {
+      "date": "2026-12-09",
+      "value": "100.6385"
     }
   ],
   "marketSeries": {
     "eur": [
-      {
-        "date": "2026-09-10",
-        "value": "110.8645"
-      },
       {
         "date": "2026-09-11",
         "value": "110.7675"
@@ -589,13 +585,13 @@
       {
         "date": "2026-12-08",
         "value": "100.369"
+      },
+      {
+        "date": "2026-12-09",
+        "value": "100.6385"
       }
     ],
     "usd": [
-      {
-        "date": "2026-09-10",
-        "value": "95.4412"
-      },
       {
         "date": "2026-09-11",
         "value": "95.5551"
@@ -847,6 +843,10 @@
       {
         "date": "2026-12-08",
         "value": "92.5401"
+      },
+      {
+        "date": "2026-12-09",
+        "value": "92.4986"
       }
     ],
     "oil": [
@@ -1097,6 +1097,26 @@
       {
         "date": "2026-12-01",
         "value": "98.28"
+      },
+      {
+        "date": "2026-12-02",
+        "value": "101.81"
+      },
+      {
+        "date": "2026-12-03",
+        "value": "99.52"
+      },
+      {
+        "date": "2026-12-04",
+        "value": "96.89"
+      },
+      {
+        "date": "2026-12-07",
+        "value": "95.19"
+      },
+      {
+        "date": "2026-12-08",
+        "value": "101.36"
       }
     ],
     "yield": [
@@ -1134,6 +1154,10 @@
       },
       {
         "date": "2026-12-07",
+        "value": "5.01"
+      },
+      {
+        "date": "2026-12-08",
         "value": "5.01"
       }
     ]

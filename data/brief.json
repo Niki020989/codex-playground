@@ -1,6 +1,24 @@
 {
   "news": [
     {
+      "title": "Auction of State Government Securities",
+      "summary": "The following State Governments have offered to sell stock by way of auction, for an aggregate amount of ₹30,475 Crore (Face Value).",
+      "topic": "Government bonds",
+      "context": "Government borrowing and auction results offer a read on bond demand and funding costs.",
+      "source": "Reserve Bank of India",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64188",
+      "publishedAt": "2026-12-11T13:10:00+00:00"
+    },
+    {
+      "title": "Auction of 91-Day, 182-Day and 364-Day Treasury Bills",
+      "summary": "Reserve Bank of India announces the auction of Government of India Treasury Bills as per the following details: Sr.",
+      "topic": "Government bonds",
+      "context": "Government borrowing and auction results offer a read on bond demand and funding costs.",
+      "source": "Reserve Bank of India",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64182",
+      "publishedAt": "2026-12-11T12:00:00+00:00"
+    },
+    {
       "title": "Money Market Operations as on December 10, 2026",
       "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A.",
       "topic": "Banking and liquidity",
@@ -53,27 +71,9 @@
       "source": "Federal Reserve",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
       "publishedAt": "2026-12-09T19:00:00+00:00"
-    },
-    {
-      "title": "Treasury Bills: Full Auction Result",
-      "summary": "(Amount in ₹ crore) Auction Results 91-Day 182-Day 364-Day I.",
-      "topic": "Government bonds",
-      "context": "Government borrowing and auction results offer a read on bond demand and funding costs.",
-      "source": "Reserve Bank of India",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64156",
-      "publishedAt": "2026-12-09T09:10:00+00:00"
-    },
-    {
-      "title": "State Government Securities - Full Auction Result",
-      "summary": "",
-      "topic": "Government bonds",
-      "context": "Government borrowing and auction results offer a read on bond demand and funding costs.",
-      "source": "Reserve Bank of India",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64151",
-      "publishedAt": "2026-12-08T11:00:00+00:00"
     }
   ],
-  "newsUpdatedAt": "2026-12-11T06:12:45+00:00",
+  "newsUpdatedAt": "2026-12-13T04:56:04+00:00",
   "eurInr": [
     {
       "date": "2026-09-14",
@@ -862,10 +862,6 @@
       }
     ],
     "oil": [
-      {
-        "date": "2026-09-08",
-        "value": "106.12"
-      },
       {
         "date": "2026-09-09",
         "value": "109.51"

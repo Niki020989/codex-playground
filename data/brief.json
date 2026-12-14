@@ -1,6 +1,15 @@
 {
   "news": [
     {
+      "title": "Money Market Operations as on December 11, 2026",
+      "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A.",
+      "topic": "Banking and liquidity",
+      "context": "Banking and liquidity releases help track how financial conditions are changing.",
+      "source": "Reserve Bank of India",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64190",
+      "publishedAt": "2026-12-14T03:30:00+00:00"
+    },
+    {
       "title": "Auction of State Government Securities",
       "summary": "The following State Governments have offered to sell stock by way of auction, for an aggregate amount of ₹30,475 Crore (Face Value).",
       "topic": "Government bonds",
@@ -62,18 +71,9 @@
       "source": "Federal Reserve",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
       "publishedAt": "2026-12-09T19:00:00+00:00"
-    },
-    {
-      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-      "summary": "",
-      "topic": "Rates and policy",
-      "context": "Policy decisions and guidance can affect borrowing costs and bond yields.",
-      "source": "Federal Reserve",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-      "publishedAt": "2026-12-09T19:00:00+00:00"
     }
   ],
-  "newsUpdatedAt": "2026-12-13T04:56:04+00:00",
+  "newsUpdatedAt": "2026-12-14T04:00:00+00:00",
   "eurInr": [
     {
       "date": "2026-09-14",
@@ -862,10 +862,6 @@
       }
     ],
     "oil": [
-      {
-        "date": "2026-09-09",
-        "value": "109.51"
-      },
       {
         "date": "2026-09-10",
         "value": "120.98"

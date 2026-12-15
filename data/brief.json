@@ -1,6 +1,42 @@
 {
   "news": [
     {
+      "title": "Result of Yield/Price Based Auction of State Government Securities",
+      "summary": "Sr.",
+      "topic": "Government bonds",
+      "context": "Government borrowing and auction results offer a read on bond demand and funding costs.",
+      "source": "Reserve Bank of India",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64197",
+      "publishedAt": "2026-12-15T10:10:00+00:00"
+    },
+    {
+      "title": "Money Market Operations as on December 14, 2026",
+      "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A.",
+      "topic": "Banking and liquidity",
+      "context": "Banking and liquidity releases help track how financial conditions are changing.",
+      "source": "Reserve Bank of India",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64195",
+      "publishedAt": "2026-12-15T03:30:00+00:00"
+    },
+    {
+      "title": "Money Market Operations as on December 13, 2026",
+      "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A.",
+      "topic": "Banking and liquidity",
+      "context": "Banking and liquidity releases help track how financial conditions are changing.",
+      "source": "Reserve Bank of India",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64193",
+      "publishedAt": "2026-12-14T06:15:00+00:00"
+    },
+    {
+      "title": "Money Market Operations as on December 12, 2026",
+      "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A.",
+      "topic": "Banking and liquidity",
+      "context": "Banking and liquidity releases help track how financial conditions are changing.",
+      "source": "Reserve Bank of India",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64192",
+      "publishedAt": "2026-12-14T06:10:00+00:00"
+    },
+    {
       "title": "Money Market Operations as on December 11, 2026",
       "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A.",
       "topic": "Banking and liquidity",
@@ -35,54 +71,10 @@
       "source": "Reserve Bank of India",
       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64175",
       "publishedAt": "2026-12-11T03:30:00+00:00"
-    },
-    {
-      "title": "Developments in India’s Balance of Payments for the Month of October 2026",
-      "summary": "Preliminary data on India’s balance of payments (BoP) for October 2026 are presented in the following table.",
-      "topic": "Rupee and external sector",
-      "context": "External balances and currency developments help explain India's exposure to global markets.",
-      "source": "Reserve Bank of India",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64172",
-      "publishedAt": "2026-12-10T12:00:00+00:00"
-    },
-    {
-      "title": "Foreign Exchange Turnover Data: November 23, 2026 – November 27, 2026",
-      "summary": "",
-      "topic": "Rupee and external sector",
-      "context": "External balances and currency developments help explain India's exposure to global markets.",
-      "source": "Reserve Bank of India",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64168",
-      "publishedAt": "2026-12-10T06:25:00+00:00"
-    },
-    {
-      "title": "Money Market Operations as on December 09, 2026",
-      "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A.",
-      "topic": "Banking and liquidity",
-      "context": "Banking and liquidity releases help track how financial conditions are changing.",
-      "source": "Reserve Bank of India",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64163",
-      "publishedAt": "2026-12-10T03:30:00+00:00"
-    },
-    {
-      "title": "Federal Reserve issues FOMC statement",
-      "summary": "",
-      "topic": "Rates and policy",
-      "context": "Policy decisions and guidance can affect borrowing costs and bond yields.",
-      "source": "Federal Reserve",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-      "publishedAt": "2026-12-09T19:00:00+00:00"
     }
   ],
-  "newsUpdatedAt": "2026-12-14T04:00:00+00:00",
+  "newsUpdatedAt": "2026-12-15T10:21:03+00:00",
   "eurInr": [
-    {
-      "date": "2026-09-14",
-      "value": "110.3755"
-    },
-    {
-      "date": "2026-09-15",
-      "value": "110.7285"
-    },
     {
       "date": "2026-09-16",
       "value": "110.714"
@@ -334,18 +326,14 @@
     {
       "date": "2026-12-11",
       "value": "100.004"
+    },
+    {
+      "date": "2026-12-14",
+      "value": "99.145"
     }
   ],
   "marketSeries": {
     "eur": [
-      {
-        "date": "2026-09-14",
-        "value": "110.3755"
-      },
-      {
-        "date": "2026-09-15",
-        "value": "110.7285"
-      },
       {
         "date": "2026-09-16",
         "value": "110.714"
@@ -597,17 +585,13 @@
       {
         "date": "2026-12-11",
         "value": "100.004"
+      },
+      {
+        "date": "2026-12-14",
+        "value": "99.145"
       }
     ],
     "usd": [
-      {
-        "date": "2026-09-14",
-        "value": "95.5549"
-      },
-      {
-        "date": "2026-09-15",
-        "value": "95.9602"
-      },
       {
         "date": "2026-09-16",
         "value": "95.9643"
@@ -859,13 +843,13 @@
       {
         "date": "2026-12-11",
         "value": "92.4251"
+      },
+      {
+        "date": "2026-12-14",
+        "value": "92.1936"
       }
     ],
     "oil": [
-      {
-        "date": "2026-09-10",
-        "value": "120.98"
-      },
       {
         "date": "2026-09-11",
         "value": "118.06"
@@ -1167,6 +1151,10 @@
       {
         "date": "2026-12-10",
         "value": "4.93"
+      },
+      {
+        "date": "2026-12-11",
+        "value": "4.88"
       }
     ]
   }

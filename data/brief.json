@@ -1,6 +1,24 @@
 {
   "news": [
     {
+      "title": "Money Market Operations as on December 15, 2026",
+      "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A.",
+      "topic": "Banking and liquidity",
+      "context": "Banking and liquidity releases help track how financial conditions are changing.",
+      "source": "Reserve Bank of India",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64202",
+      "publishedAt": "2026-12-16T03:30:00+00:00"
+    },
+    {
+      "title": "State Government Securities - Full Auction Result",
+      "summary": "",
+      "topic": "Government bonds",
+      "context": "Government borrowing and auction results offer a read on bond demand and funding costs.",
+      "source": "Reserve Bank of India",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64198",
+      "publishedAt": "2026-12-15T11:15:00+00:00"
+    },
+    {
       "title": "Result of Yield/Price Based Auction of State Government Securities",
       "summary": "Sr.",
       "topic": "Government bonds",
@@ -53,32 +71,10 @@
       "source": "Reserve Bank of India",
       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64188",
       "publishedAt": "2026-12-11T13:10:00+00:00"
-    },
-    {
-      "title": "Auction of 91-Day, 182-Day and 364-Day Treasury Bills",
-      "summary": "Reserve Bank of India announces the auction of Government of India Treasury Bills as per the following details: Sr.",
-      "topic": "Government bonds",
-      "context": "Government borrowing and auction results offer a read on bond demand and funding costs.",
-      "source": "Reserve Bank of India",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64182",
-      "publishedAt": "2026-12-11T12:00:00+00:00"
-    },
-    {
-      "title": "Money Market Operations as on December 10, 2026",
-      "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A.",
-      "topic": "Banking and liquidity",
-      "context": "Banking and liquidity releases help track how financial conditions are changing.",
-      "source": "Reserve Bank of India",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64175",
-      "publishedAt": "2026-12-11T03:30:00+00:00"
     }
   ],
-  "newsUpdatedAt": "2026-12-15T10:21:03+00:00",
+  "newsUpdatedAt": "2026-12-16T06:08:13+00:00",
   "eurInr": [
-    {
-      "date": "2026-09-16",
-      "value": "110.714"
-    },
     {
       "date": "2026-09-17",
       "value": "110.1475"
@@ -330,14 +326,14 @@
     {
       "date": "2026-12-14",
       "value": "99.145"
+    },
+    {
+      "date": "2026-12-15",
+      "value": "98.7385"
     }
   ],
   "marketSeries": {
     "eur": [
-      {
-        "date": "2026-09-16",
-        "value": "110.714"
-      },
       {
         "date": "2026-09-17",
         "value": "110.1475"
@@ -589,13 +585,13 @@
       {
         "date": "2026-12-14",
         "value": "99.145"
+      },
+      {
+        "date": "2026-12-15",
+        "value": "98.7385"
       }
     ],
     "usd": [
-      {
-        "date": "2026-09-16",
-        "value": "95.9643"
-      },
       {
         "date": "2026-09-17",
         "value": "95.9389"
@@ -847,13 +843,13 @@
       {
         "date": "2026-12-14",
         "value": "92.1936"
+      },
+      {
+        "date": "2026-12-15",
+        "value": "91.9952"
       }
     ],
     "oil": [
-      {
-        "date": "2026-09-11",
-        "value": "118.06"
-      },
       {
         "date": "2026-09-14",
         "value": "121.25"
@@ -1155,6 +1151,10 @@
       {
         "date": "2026-12-11",
         "value": "4.88"
+      },
+      {
+        "date": "2026-12-14",
+        "value": "4.86"
       }
     ]
   }

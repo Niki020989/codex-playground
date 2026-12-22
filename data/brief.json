@@ -1,6 +1,33 @@
 {
   "news": [
     {
+      "title": "State Government Securities - Full Auction Result",
+      "summary": "",
+      "topic": "Government bonds",
+      "context": "Government borrowing and auction results offer a read on bond demand and funding costs.",
+      "source": "Reserve Bank of India",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64238",
+      "publishedAt": "2026-12-22T11:30:00+00:00"
+    },
+    {
+      "title": "Result of Yield/Price Based Auction of State Government Securities",
+      "summary": "Sr.",
+      "topic": "Government bonds",
+      "context": "Government borrowing and auction results offer a read on bond demand and funding costs.",
+      "source": "Reserve Bank of India",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64237",
+      "publishedAt": "2026-12-22T10:20:00+00:00"
+    },
+    {
+      "title": "Money Market Operations as on December 21, 2026",
+      "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A.",
+      "topic": "Banking and liquidity",
+      "context": "Banking and liquidity releases help track how financial conditions are changing.",
+      "source": "Reserve Bank of India",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64234",
+      "publishedAt": "2026-12-22T03:30:00+00:00"
+    },
+    {
       "title": "RBI issues Reserve Bank of India (Secondary Market Transactions in Government Securities) Directions, 2026",
       "summary": "",
       "topic": "Government bonds",
@@ -44,41 +71,10 @@
       "source": "Reserve Bank of India",
       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64223",
       "publishedAt": "2026-12-18T13:00:00+00:00"
-    },
-    {
-      "title": "Auction of 91-Day, 182-Day and 364-Day Treasury Bills",
-      "summary": "Reserve Bank of India announces the auction of Government of India Treasury Bills as per the following details: Sr.",
-      "topic": "Government bonds",
-      "context": "Government borrowing and auction results offer a read on bond demand and funding costs.",
-      "source": "Reserve Bank of India",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64222",
-      "publishedAt": "2026-12-18T12:00:00+00:00"
-    },
-    {
-      "title": "Minutes of the Monetary Policy Committee Meeting, December 2 to 4, 2026",
-      "summary": "",
-      "topic": "Rates and policy",
-      "context": "Policy decisions and guidance can affect borrowing costs and bond yields.",
-      "source": "Reserve Bank of India",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220",
-      "publishedAt": "2026-12-18T11:30:00+00:00"
-    },
-    {
-      "title": "Money Market Operations as on December 17, 2026",
-      "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A.",
-      "topic": "Banking and liquidity",
-      "context": "Banking and liquidity releases help track how financial conditions are changing.",
-      "source": "Reserve Bank of India",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64215",
-      "publishedAt": "2026-12-18T03:30:00+00:00"
     }
   ],
-  "newsUpdatedAt": "2026-12-21T21:19:02+00:00",
+  "newsUpdatedAt": "2026-12-22T19:40:28+00:00",
   "eurInr": [
-    {
-      "date": "2026-09-23",
-      "value": "109.25"
-    },
     {
       "date": "2026-09-24",
       "value": "109.0775"
@@ -330,14 +326,14 @@
     {
       "date": "2026-12-21",
       "value": "98.906"
+    },
+    {
+      "date": "2026-12-22",
+      "value": "99.1975"
     }
   ],
   "marketSeries": {
     "eur": [
-      {
-        "date": "2026-09-23",
-        "value": "109.25"
-      },
       {
         "date": "2026-09-24",
         "value": "109.0775"
@@ -589,13 +585,13 @@
       {
         "date": "2026-12-21",
         "value": "98.906"
+      },
+      {
+        "date": "2026-12-22",
+        "value": "99.1975"
       }
     ],
     "usd": [
-      {
-        "date": "2026-09-23",
-        "value": "95.7410"
-      },
       {
         "date": "2026-09-24",
         "value": "95.9598"
@@ -847,6 +843,10 @@
       {
         "date": "2026-12-21",
         "value": "92.3751"
+      },
+      {
+        "date": "2026-12-22",
+        "value": "92.7947"
       }
     ],
     "oil": [

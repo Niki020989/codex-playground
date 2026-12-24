@@ -1,6 +1,33 @@
 {
   "news": [
     {
+      "title": "Auction of State Government Securities",
+      "summary": "The following State Governments have offered to sell stock by way of auction, for an aggregate amount of ₹24,800 Crore (Face Value).",
+      "topic": "Government bonds",
+      "context": "Government borrowing and auction results offer a read on bond demand and funding costs.",
+      "source": "Reserve Bank of India",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64255",
+      "publishedAt": "2026-12-24T13:15:00+00:00"
+    },
+    {
+      "title": "Auction of 91-Day, 182-Day and 364-Day Treasury Bills",
+      "summary": "Reserve Bank of India announces the auction of Government of India Treasury Bills as per the following details: Sr.",
+      "topic": "Government bonds",
+      "context": "Government borrowing and auction results offer a read on bond demand and funding costs.",
+      "source": "Reserve Bank of India",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64253",
+      "publishedAt": "2026-12-24T11:45:00+00:00"
+    },
+    {
+      "title": "Money Market Operations as on December 23, 2026",
+      "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A.",
+      "topic": "Banking and liquidity",
+      "context": "Banking and liquidity releases help track how financial conditions are changing.",
+      "source": "Reserve Bank of India",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64247",
+      "publishedAt": "2026-12-24T03:30:00+00:00"
+    },
+    {
       "title": "Treasury Bills: Full Auction Result",
       "summary": "(Amount in ₹ crore) Auction Results 91-Day* 182-Day 364-Day I.",
       "topic": "Government bonds",
@@ -44,41 +71,10 @@
       "source": "Reserve Bank of India",
       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64237",
       "publishedAt": "2026-12-22T10:20:00+00:00"
-    },
-    {
-      "title": "Money Market Operations as on December 21, 2026",
-      "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A.",
-      "topic": "Banking and liquidity",
-      "context": "Banking and liquidity releases help track how financial conditions are changing.",
-      "source": "Reserve Bank of India",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64234",
-      "publishedAt": "2026-12-22T03:30:00+00:00"
-    },
-    {
-      "title": "RBI issues Reserve Bank of India (Secondary Market Transactions in Government Securities) Directions, 2026",
-      "summary": "",
-      "topic": "Government bonds",
-      "context": "Government borrowing and auction results offer a read on bond demand and funding costs.",
-      "source": "Reserve Bank of India",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64230",
-      "publishedAt": "2026-12-21T12:10:00+00:00"
-    },
-    {
-      "title": "Money Market Operations as on December 20, 2026",
-      "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A.",
-      "topic": "Banking and liquidity",
-      "context": "Banking and liquidity releases help track how financial conditions are changing.",
-      "source": "Reserve Bank of India",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64229",
-      "publishedAt": "2026-12-21T06:40:00+00:00"
     }
   ],
-  "newsUpdatedAt": "2026-12-23T19:20:24+00:00",
+  "newsUpdatedAt": "2026-12-24T19:16:53+00:00",
   "eurInr": [
-    {
-      "date": "2026-09-25",
-      "value": "109.2605"
-    },
     {
       "date": "2026-09-28",
       "value": "109.2095"
@@ -330,14 +326,14 @@
     {
       "date": "2026-12-23",
       "value": "99.145"
+    },
+    {
+      "date": "2026-12-24",
+      "value": "99.3505"
     }
   ],
   "marketSeries": {
     "eur": [
-      {
-        "date": "2026-09-25",
-        "value": "109.2605"
-      },
       {
         "date": "2026-09-28",
         "value": "109.2095"
@@ -589,13 +585,13 @@
       {
         "date": "2026-12-23",
         "value": "99.145"
+      },
+      {
+        "date": "2026-12-24",
+        "value": "99.3505"
       }
     ],
     "usd": [
-      {
-        "date": "2026-09-25",
-        "value": "95.8173"
-      },
       {
         "date": "2026-09-28",
         "value": "95.9830"
@@ -847,6 +843,10 @@
       {
         "date": "2026-12-23",
         "value": "92.8498"
+      },
+      {
+        "date": "2026-12-24",
+        "value": "92.8943"
       }
     ],
     "oil": [
@@ -1194,6 +1194,10 @@
       },
       {
         "date": "2026-12-21",
+        "value": "5.02"
+      },
+      {
+        "date": "2026-12-22",
         "value": "5.02"
       }
     ]

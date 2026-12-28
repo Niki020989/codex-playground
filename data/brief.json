@@ -1,6 +1,15 @@
 {
   "news": [
     {
+      "title": "Conversion/Switch of State Government Securities",
+      "summary": "",
+      "topic": "Government bonds",
+      "context": "Government borrowing and auction results offer a read on bond demand and funding costs.",
+      "source": "Reserve Bank of India",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64270",
+      "publishedAt": "2026-12-28T12:10:00+00:00"
+    },
+    {
       "title": "Auction of State Government Securities",
       "summary": "The following State Governments have offered to sell stock by way of auction, for an aggregate amount of ₹24,800 Crore (Face Value).",
       "topic": "Government bonds",
@@ -62,27 +71,10 @@
       "source": "Reserve Bank of India",
       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64238",
       "publishedAt": "2026-12-22T11:30:00+00:00"
-    },
-    {
-      "title": "Result of Yield/Price Based Auction of State Government Securities",
-      "summary": "Sr.",
-      "topic": "Government bonds",
-      "context": "Government borrowing and auction results offer a read on bond demand and funding costs.",
-      "source": "Reserve Bank of India",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64237",
-      "publishedAt": "2026-12-22T10:20:00+00:00"
     }
   ],
-  "newsUpdatedAt": "2026-12-24T19:16:53+00:00",
+  "newsUpdatedAt": "2026-12-28T23:01:19+00:00",
   "eurInr": [
-    {
-      "date": "2026-09-28",
-      "value": "109.2095"
-    },
-    {
-      "date": "2026-09-29",
-      "value": "108.991"
-    },
     {
       "date": "2026-09-30",
       "value": "108.8205"
@@ -330,18 +322,14 @@
     {
       "date": "2026-12-24",
       "value": "99.3505"
+    },
+    {
+      "date": "2026-12-28",
+      "value": "99.8255"
     }
   ],
   "marketSeries": {
     "eur": [
-      {
-        "date": "2026-09-28",
-        "value": "109.2095"
-      },
-      {
-        "date": "2026-09-29",
-        "value": "108.991"
-      },
       {
         "date": "2026-09-30",
         "value": "108.8205"
@@ -589,17 +577,13 @@
       {
         "date": "2026-12-24",
         "value": "99.3505"
+      },
+      {
+        "date": "2026-12-28",
+        "value": "99.8255"
       }
     ],
     "usd": [
-      {
-        "date": "2026-09-28",
-        "value": "95.9830"
-      },
-      {
-        "date": "2026-09-29",
-        "value": "95.9850"
-      },
       {
         "date": "2026-09-30",
         "value": "95.8349"
@@ -847,6 +831,10 @@
       {
         "date": "2026-12-24",
         "value": "92.8943"
+      },
+      {
+        "date": "2026-12-28",
+        "value": "93.4958"
       }
     ],
     "oil": [
@@ -1199,6 +1187,14 @@
       {
         "date": "2026-12-22",
         "value": "5.02"
+      },
+      {
+        "date": "2026-12-23",
+        "value": "5.03"
+      },
+      {
+        "date": "2026-12-24",
+        "value": "5.04"
       }
     ]
   }

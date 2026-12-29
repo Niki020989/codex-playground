@@ -1,6 +1,15 @@
 {
   "news": [
     {
+      "title": "State Government Securities - Full Auction Result",
+      "summary": "",
+      "topic": "Government bonds",
+      "context": "Government borrowing and auction results offer a read on bond demand and funding costs.",
+      "source": "Reserve Bank of India",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64277",
+      "publishedAt": "2026-12-29T11:20:00+00:00"
+    },
+    {
       "title": "Conversion/Switch of State Government Securities",
       "summary": "",
       "topic": "Government bonds",
@@ -62,23 +71,10 @@
       "source": "Reserve Bank of India",
       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64240",
       "publishedAt": "2026-12-23T03:30:00+00:00"
-    },
-    {
-      "title": "State Government Securities - Full Auction Result",
-      "summary": "",
-      "topic": "Government bonds",
-      "context": "Government borrowing and auction results offer a read on bond demand and funding costs.",
-      "source": "Reserve Bank of India",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64238",
-      "publishedAt": "2026-12-22T11:30:00+00:00"
     }
   ],
-  "newsUpdatedAt": "2026-12-28T23:01:19+00:00",
+  "newsUpdatedAt": "2026-12-29T20:29:42+00:00",
   "eurInr": [
-    {
-      "date": "2026-09-30",
-      "value": "108.8205"
-    },
     {
       "date": "2026-10-01",
       "value": "108.832"
@@ -326,14 +322,14 @@
     {
       "date": "2026-12-28",
       "value": "99.8255"
+    },
+    {
+      "date": "2026-12-29",
+      "value": "99.767"
     }
   ],
   "marketSeries": {
     "eur": [
-      {
-        "date": "2026-09-30",
-        "value": "108.8205"
-      },
       {
         "date": "2026-10-01",
         "value": "108.832"
@@ -581,13 +577,13 @@
       {
         "date": "2026-12-28",
         "value": "99.8255"
+      },
+      {
+        "date": "2026-12-29",
+        "value": "99.767"
       }
     ],
     "usd": [
-      {
-        "date": "2026-09-30",
-        "value": "95.8349"
-      },
       {
         "date": "2026-10-01",
         "value": "96.3286"
@@ -835,6 +831,10 @@
       {
         "date": "2026-12-28",
         "value": "93.4958"
+      },
+      {
+        "date": "2026-12-29",
+        "value": "93.5725"
       }
     ],
     "oil": [
